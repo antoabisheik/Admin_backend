@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" fill="none">
+  <g stroke="#0F5C4A" stroke-width="56" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top ribbon plane -->
+    <path d="
+      M 175 285
+      L 500 120
+      L 825 285
+      L 705 395
+      L 500 300
+      L 295 395
+      L 175 285
+    " />
+
+    <!-- Middle diagonal ribbon (front band) -->
+    <path d="
+      M 175 455
+      L 295 395
+      L 705 625
+      L 825 565
+      L 825 720
+      L 705 780
+      L 175 455
+    " />
+
+    <!-- Bottom ribbon plane -->
+    <path d="
+      M 175 715
+      L 500 885
+      L 825 715
+      L 705 605
+      L 500 705
+      L 295 605
+      L 175 715
+    " />
+  </g>
+</svg>
