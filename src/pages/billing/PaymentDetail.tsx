@@ -243,12 +243,12 @@ export const PaymentDetail: React.FC = () => {
             <div>
               <p className="text-sm text-gray-500">Invoice Amount</p>
               <p className="text-base font-semibold text-gray-900">
-                {formatCurrency(invoice.totalAmount)}
+                {formatCurrency(invoice.totalAmount ?? 0)}
               </p>
             </div>
             <div>
               <p className="text-sm text-gray-500">Issue Date</p>
-              <p className="text-base text-gray-900">{formatDate(invoice.issueDate)}</p>
+              <p className="text-base text-gray-900">{invoice.issueDate ? formatDate(invoice.issueDate as string) : 'N/A'}</p>
             </div>
             <div>
               <p className="text-sm text-gray-500">Due Date</p>
@@ -355,7 +355,7 @@ export const PaymentDetail: React.FC = () => {
             <div className="flex-1">
               <p className="text-sm font-medium text-gray-900">Invoice Generated</p>
               <p className="text-sm text-gray-500">
-                {formatDate(invoice.issueDate)} • {invoice.invoiceNumber}
+                {invoice.issueDate ? formatDate(invoice.issueDate as string) : 'N/A'} • {invoice.invoiceNumber}
               </p>
             </div>
           </div>
